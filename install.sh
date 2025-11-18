@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -eu
+
+PREFIX="${XDG_DATA_HOME:-$HOME/.local/share}"
+CARDDECK_DIR="carddecks"
+KPAT_THEMES_DIR="kpat/themes"
+
+mkdir -p "$PREFIX/$CARDDECK_DIR" "$PREFIX/$KPAT_THEMES_DIR"
+cp -R "$CARDDECK_DIR/." "$PREFIX/$CARDDECK_DIR/"
+cp -R "$KPAT_THEMES_DIR/." "$PREFIX/$KPAT_THEMES_DIR/"
